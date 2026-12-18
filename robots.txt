@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Atualize com o domínio real após a publicação:
+# Sitemap: https://SEU-DOMINIO/sitemap.xml
